@@ -1,0 +1,20 @@
+{
+  "name": "ptemcee",
+  "package": "ptemcee",
+  "version": "1.0.0",
+  "title": "مكتبة ptemcee للغة APL",
+  "description": "مكتبة ptemcee للغة APL. كلمات عربية للغة APL تلف حزمة ptemcee.",
+  "entry": "ptemcee_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ptemcee"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ptemcee"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ptemcee"
+}
