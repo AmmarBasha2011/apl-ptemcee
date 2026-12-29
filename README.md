@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة ptemcee للغة APL
 
 مكتبة ptemcee للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ptemcee`.
